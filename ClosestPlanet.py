@@ -5,9 +5,9 @@ import random
 
 #todo make a slider for time controls
 
-dt = 0.1
+dt = 0.01
 time = 0
-speed_factor = 2
+speed_factor = 1
 
 
 
@@ -32,7 +32,7 @@ class Planet:
         self.period = self.distance**(3/2)
 
         #set up angular coords
-        self.angular_speed = 2*pi / self.period * dt
+        self.angular_speed = 2*pi / self.period
         self.dt = dt
 
         #if we aren't using the randomisation protocol, find our starting angle and go from there
